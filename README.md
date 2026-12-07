@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./header.jpg" alt="Dae's GitHub header" width="100%" />
+<img src="./Header.jpg" alt="Dae's GitHub header" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=E8DC4F&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I'm+Dae;3rd-Year+BS+Computer+Science+%40+MMSU;I+build+AI-powered+software+for+business;Open+to+internships+and+collaborations" alt="Typing animation" />
