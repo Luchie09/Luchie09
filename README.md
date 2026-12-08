@@ -1,12 +1,6 @@
-<!--
-  Setup: put README.md and the SVG files in the root of your profile repository
-  (the repo named exactly like your GitHub username).
-  Then replace YOUR_LINKEDIN, YOUR_EMAIL and the portfolio link below.
--->
-
 <div align="center">
 
-<img src="banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" />
+<a href="#"><img src="banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" /></a>
 
 <br/><br/>
 
@@ -17,7 +11,7 @@
 
 <br/><br/>
 
-<img src="./divider.svg" width="100%" height="2" alt="" />
+<a href="#"><img src="./divider.svg" width="100%" height="2" alt="" /></a>
 
 <h2>About</h2>
 
@@ -27,19 +21,19 @@
   and data analytics for data-driven decisions and visualization.
 </p>
 
-<img src="./focus.svg" width="100%" alt="Focus areas: software product, AI automation, and data analytics" />
+<a href="#"><img src="./focus.svg" width="100%" alt="Focus areas: software product, AI automation, and data analytics" /></a>
 
 <br/><br/>
 
-<img src="./divider.svg" width="100%" height="2" alt="" />
+<a href="#"><img src="./divider.svg" width="100%" height="2" alt="" /></a>
 
 <h2>Technologies</h2>
 
-<img src="./tech.svg" width="100%" alt="Technologies. Web development: HTML, CSS, JavaScript, PHP, React, Next.js, Laravel, Supabase, PostgreSQL. AI automation: Python, n8n. Data analytics and machine learning: Python, Google Colab, MySQL, Excel, Tableau, Power BI." />
+<a href="#"><img src="./tech.svg" width="100%" alt="Technologies. Web development: HTML, CSS, JavaScript, PHP, React, Next.js, Laravel, Supabase, PostgreSQL. AI automation: Python, n8n. Data analytics and machine learning: Python, Google Colab, MySQL, Excel, Tableau, Power BI." /></a>
 
 <br/><br/>
 
-<img src="./divider.svg" width="100%" height="2" alt="" />
+<a href="#"><img src="./divider.svg" width="100%" height="2" alt="" /></a>
 
 <p>Open for <b>internship and commission</b>. Reach out through any of the links above.</p>
 
