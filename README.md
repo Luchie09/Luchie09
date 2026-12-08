@@ -6,18 +6,18 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" />
+<img src="./banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" />
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="./assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="./assets/link-email.svg" height="38" alt="Email" /></a>
-<a href="https://YOUR_PORTFOLIO_URL"><img src="./assets/link-portfolio.svg" height="38" alt="Portfolio" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="./assets/link-github.svg" height="38" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="./link-linkedin.svg" height="38" alt="LinkedIn" /></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="./link-email.svg" height="38" alt="Email" /></a>
+<a href="https://YOUR_PORTFOLIO_URL"><img src="./ink-portfolio.svg" height="38" alt="Portfolio" /></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="./link-github.svg" height="38" alt="GitHub" /></a>
 
 <br/><br/>
 
-<img src="./assets/divider.svg" width="100%" height="2" alt="" />
+<img src="./divider.svg" width="100%" height="2" alt="" />
 
 <h2>About</h2>
 
@@ -27,11 +27,11 @@
   and data analytics for data-driven decisions and visualization.
 </p>
 
-<img src="./assets/focus.svg" width="100%" alt="Focus areas: software product, AI automation, and data analytics" />
+<img src="./focus.svg" width="100%" alt="Focus areas: software product, AI automation, and data analytics" />
 
 <br/><br/>
 
-<img src="./assets/divider.svg" width="100%" height="2" alt="" />
+<img src="./divider.svg" width="100%" height="2" alt="" />
 
 <h2>Technologies</h2>
 
@@ -48,7 +48,7 @@
 
 <br/><br/>
 
-<img src="./assets/divider.svg" width="100%" height="2" alt="" />
+<img src="./divider.svg" width="100%" height="2" alt="" />
 
 <p>Open to <b>internships and collaborations</b>. Reach out through any of the links above.</p>
 
