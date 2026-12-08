@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" />
+<img src="banner.svg" alt="Hi, I'm Dae - Computer Science student building AI-engineered software products, AI automation and data analytics" width="100%" />
 
 <br/><br/>
 
